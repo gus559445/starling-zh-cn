@@ -21,8 +21,5 @@ static ALLOCATOR: horizon_threads::Allocator = horizon_threads::ALLOCATOR;
 static ALLOCATOR: horizon_threads::CensusAllocator = horizon_threads::CensusAllocator;
 pub mod game;
 
-/// 中文界面词库：英文原文 -> 简体中文（渲染层汇聚点调用）。
-pub mod i18n_zh;
-
 pub mod diagnostics;
 pub mod performance;
